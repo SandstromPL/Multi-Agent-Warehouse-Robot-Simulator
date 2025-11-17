@@ -96,7 +96,8 @@ PROJECT/
 **1. Clone or navigate to the project directory:**
 
 ```bash
-cd /path/to/PROJECT
+git clone https://github.com/SandstromPL/Multi-Agent-Warehouse-Robot-Simulator.git
+cd Multi-Agent-Warehouse-Robot-Simulator
 ```
 
 **2. Create a virtual environment (recommended):**
