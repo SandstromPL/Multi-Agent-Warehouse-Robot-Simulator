@@ -4,7 +4,7 @@
 
 **Course:** CSL304 - Artificial Intelligence  
 **Institution:** Indian Institute of Technology (IIT) Bhilai  
-**Semester:** 5 (2024-25)
+**Semester:** 5 (2025-26)
 
 ### Group ID: 22
 - **Paritosh Lahre** - 12341550
