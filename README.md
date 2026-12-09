@@ -7,7 +7,7 @@
 **Semester:** 5 (2025-26)
 
 ### Group ID: 22
-- **Paritosh Lahre** - 12341550
+- **Paritosh Lahre** - 123
 - **Agastya Nath** - 12340140
 - **Y. Rahul Dev Reddy** - 12342390
 - **Aarya Shadangule** - 12340020
